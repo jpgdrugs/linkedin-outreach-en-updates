@@ -1,7 +1,7 @@
 {
-    "version": "3.3.15",
+    "version": "3.3.16",
     "windows_url": "",
-    "mac_url": "https://github.com/jpgdrugs/linkedin-outreach-en-updates/releases/download/v3.3.15/LinkedInOutreach-3.3.15-mac-update.zip",
-    "notes": "More reliable check for existing chats: the app now reliably detects when a\nconversation with a contact already exists, even if only you have written so far and\nno reply has come in yet. Before, it could still send a message in such cases.\n\nNew: right before each send, the app checks the chat once more. If you have written\nto the person yourself in the meantime, the message is not sent and is marked as\nfailed in the dashboard, with a note that an existing chat was found.",
+    "mac_url": "https://github.com/jpgdrugs/linkedin-outreach-en-updates/releases/download/v3.3.16/LinkedInOutreach-3.3.16-mac-update.zip",
+    "notes": "Better messages: before writing, the app now researches the person's profile, company\npage and website and works out whether and why your offer fits. Each message shows a\nshort line explaining why it was written that way. Rate messages with stars, and\nvery good ones are used automatically as examples for the next ones.\n\nNew: setup chat. In the settings you can set up your offer, target groups, greeting\nand examples of good messages in a conversation with the AI. The message settings\npage is now organised into four clear sections.\n\nInMails: sending works again with the current Sales Navigator layout. The app opens\nthe saved lead page directly, checks the recipient before filling anything in and\nwrites InMails in the same structure as your first messages.\n\nAlso: profiles are read completely again in the new LinkedIn layout (posts, location,\nexperience), shorter pauses between profiles, and the weekly invitation limit is\ndetected.",
     "required": false
 }
